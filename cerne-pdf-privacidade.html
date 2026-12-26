@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — Cerne PDF</title>
+<style>
+  :root { --creme:#FAEDE0; --bege:#E3CDB5; --marrom:#765039; --cafe:#4B3621; --branco:#FFFFFF; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--branco); color:var(--cafe);
+         font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { background:var(--creme); border-bottom:1px solid var(--bege); padding:32px 16px; }
+  main, header > div { max-width:760px; margin:0 auto; }
+  main { padding:24px 16px 48px; }
+  h1 { color:var(--marrom); font-size:28px; line-height:1.25; margin:0 0 8px; }
+  h2 { color:var(--marrom); font-size:20px; margin:32px 0 8px; }
+  a { color:var(--marrom); }
+  code { background:var(--creme); padding:0 4px; border-radius:4px; }
+  ul { padding-left:20px; }
+  li { margin:6px 0; }
+  .tabela { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; margin:12px 0; }
+  th, td { border:1px solid var(--bege); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:var(--creme); }
+  footer { max-width:760px; margin:0 auto; padding:0 16px 32px; font-size:14px; }
+</style>
+</head>
+<body>
+<header><div><h1>Política de Privacidade — Cerne PDF</h1>
+<p><strong>Cerne Software</strong></p>
+<p>Vigente a partir de: 25/12/2026</p></div></header>
+<main>
+<h2>1. Resumo</h2>
+<p>O Cerne PDF trabalha com os seus documentos <strong>no próprio aparelho</strong>. O aplicativo não tem servidores, não exige conta, não exibe anúncios e não envia os seus documentos, imagens ou textos para ninguém.</p>
+<h2>2. Documentos e arquivos</h2>
+<ul>
+<li>Os PDFs e imagens que você abre são lidos e processados apenas no aparelho.</li>
+<li>O aplicativo só acessa os arquivos que você escolhe no seletor do Android, ou que outro aplicativo envia para ele. Ele não pede permissão para ler o armazenamento do aparelho.</li>
+<li>Ao editar, juntar, assinar, digitalizar ou converter (por exemplo, para Word ou Excel), o original nunca é alterado. O resultado é salvo como um arquivo novo, no local que você escolher.</li>
+<li>Cópias temporárias usadas durante o processamento ficam na área privada do aplicativo e são apagadas ao terminar, ao descartar ou na abertura seguinte.</li>
+</ul>
+<h2>3. Dados guardados no aparelho</h2>
+<div class="tabela"><table><thead><tr><th>Dado</th><th>Para quê</th><th>Como apagar</th></tr></thead><tbody>
+<tr><td>Lista de documentos recentes (nome do arquivo, referência ao arquivo, número de páginas, última página lida e data)</td><td>Reabrir documentos e retomar a leitura</td><td>Botão de remover em cada item, ou desinstalar o app</td></tr>
+<tr><td>Miniaturas das páginas dos documentos recentes, na área temporária privada do aplicativo</td><td>Mostrar os recentes na tela inicial sem reabrir cada arquivo</td><td>Remover o documento dos recentes; o Android também pode descartá-las para liberar espaço</td></tr>
+<tr><td>Imagem da sua assinatura e da sua rubrica</td><td>Assinar e rubricar documentos</td><td>"Apagar assinatura salva" e "Apagar rubrica salva", ou desinstalar o app</td></tr>
+</tbody></table></div>
+<p>A assinatura e a rubrica são <strong>cifradas</strong> (AES-256), com uma chave guardada no sistema de segurança do Android (Keystore), que não sai do aparelho.</p>
+<p>Nenhum desses dados vai para o backup na nuvem nem é transferido para outro aparelho.</p>
+<h2>4. Digitalização, documento de identidade e reconhecimento de texto (Google ML Kit)</h2>
+<p>As funções "Digitalizar documento" e "Documento de identidade" usam o digitalizador do <strong>Google ML Kit</strong>, fornecido pelo Google Play Services. O reconhecimento de texto do ML Kit é usado na digitalização e na conversão de páginas digitalizadas para Word ou Excel:</p>
+<ul>
+<li>as fotos e o texto reconhecido são processados <strong>no aparelho</strong> e não são enviados pelo Cerne PDF;</li>
+<li>as fotos de documentos de identidade não ficam guardadas no aplicativo: são usadas para montar o PDF que você salva, e as cópias temporárias são apagadas;</li>
+<li>a câmera é aberta pelo digitalizador do Google; o Cerne PDF não pede permissão de câmera;</li>
+<li>segundo o Google, o ML Kit e o Google Play Services podem enviar <strong>métricas de uso e diagnóstico</strong> (por exemplo, desempenho e falhas da função) e baixar atualizações de seus módulos. Esse tratamento é feito pelo Google, conforme a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a> e os <a href="https://developers.google.com/terms">Termos das APIs do Google</a>.</li>
+</ul>
+<h2>5. Leitura em voz alta, impressão e compartilhamento</h2>
+<p>Estas funções entregam o conteúdo a outro serviço do aparelho, somente quando você as usa:</p>
+<ul>
+<li><strong>leitura em voz alta:</strong> o texto da página é entregue ao serviço de voz instalado e configurado no seu aparelho (por exemplo, o do Google ou o da Samsung). O Cerne PDF não grava o áudio. O tratamento feito por esse serviço segue a política do fornecedor dele;</li>
+<li><strong>impressão:</strong> o documento é entregue ao serviço de impressão do Android e à impressora que você escolher;</li>
+<li><strong>compartilhamento:</strong> o arquivo é entregue ao aplicativo que você escolher.</li>
+</ul>
+<h2>6. Compras (Cerne PDF Pro)</h2>
+<ul>
+<li>as compras são feitas pela Google Play, que processa o pagamento. O Cerne PDF não recebe nem guarda dados de cartão, conta bancária ou endereço;</li>
+<li>o aplicativo recebe da Google Play a confirmação da compra (produto, situação e identificador do pedido) e guarda no aparelho apenas quais recursos estão liberados, para funcionar sem internet;</li>
+<li>a biblioteca de compras da Google Play pode enviar dados de diagnóstico ao Google, conforme a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</li>
+</ul>
+<h2>7. Assinatura digital com certificado ICP-Brasil</h2>
+<ul>
+<li>o arquivo do certificado A1 (.pfx ou .p12) escolhido por você é lido uma vez. A chave privada e o certificado são guardados no cofre do Android (Android Keystore), sem possibilidade de exportação, e cada uso exige o desbloqueio do aparelho (biometria ou bloqueio de tela);</li>
+<li>a senha do arquivo é usada só na importação e não é guardada. O arquivo original não é copiado;</li>
+<li>a assinatura é calculada no aparelho. O documento e o certificado não são enviados a nenhum servidor;</li>
+<li>o certificado pode ser removido a qualquer momento na própria ferramenta ("Remover"), ou desinstalando o aplicativo.</li>
+</ul>
+<h2>8. O que o Cerne PDF não faz</h2>
+<ul>
+<li>Não coleta dados pessoais para si.</li>
+<li>Não usa ferramentas de análise, rastreamento ou publicidade.</li>
+<li>Não vende nem compartilha dados com terceiros.</li>
+</ul>
+<h2>9. Seus direitos (LGPD)</h2>
+<p>Como os dados ficam somente no seu aparelho e sob o seu controle, você pode consultá-los, corrigi-los e apagá-los a qualquer momento pelas funções do próprio aplicativo ou desinstalando-o. Dúvidas sobre esta política podem ser enviadas para a Cerne Software pelo e-mail contato.cernesoftware@gmail.com.</p>
+<h2>10. Alterações</h2>
+<p>Mudanças nesta política serão publicadas no aplicativo e na página da loja, com nova data de vigência.</p>
+</main>
+<footer>© Cerne Software</footer>
+</body>
+</html>
