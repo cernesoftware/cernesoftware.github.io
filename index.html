@@ -4,40 +4,125 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cerne Software</title>
+<meta name="description" content="Apps para Android que funcionam no seu aparelho. Conheça o Cerne PDF, para ler, organizar, editar e assinar PDFs, e o Cerne Guard.">
+<meta name="theme-color" content="#FAEDE0">
+<link rel="canonical" href="https://cernesoftware.com.br/">
+<link rel="icon" href="imagens/cerne-simbolo.svg" type="image/svg+xml">
 <style>
-  :root { --creme:#FAEDE0; --bege:#E3CDB5; --marrom:#765039; --cafe:#4B3621; }
-  * { box-sizing:border-box; }
-  body { margin:0; background:#fff; color:var(--cafe); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-  header { background:var(--creme); border-bottom:1px solid var(--bege); padding:32px 16px; }
-  main, header > div, footer { max-width:760px; margin:0 auto; }
-  main { padding:24px 16px 48px; }
-  footer { padding:0 16px 32px; font-size:14px; }
-  h1, h2 { color:var(--marrom); line-height:1.25; }
-  h1 { font-size:28px; margin:0 0 8px; }
-  h2 { font-size:20px; margin:32px 0 8px; }
-  header p { margin:4px 0; }
-  a { color:var(--marrom); }
-  li { margin:6px 0; }
-  ul { padding-left:20px; }
-  .tabela { overflow-x:auto; }
-  table { border-collapse:collapse; width:100%; margin:12px 0; }
-  th, td { border:1px solid var(--bege); padding:8px 10px; text-align:left; vertical-align:top; }
-  th { background:var(--creme); }
-  mark { background:#FFE08A; }
-  .app { border:1px solid var(--bege); border-radius:16px; padding:16px 20px; margin:16px 0; }
-  .app h2 { margin-top:0; }
+@font-face{font-family:Montserrat;src:url(fontes/montserrat.woff) format("woff");font-weight:100 900;font-display:swap}
+@font-face{font-family:Inter;src:url(fontes/inter.woff) format("woff");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--creme:#FAEDE0;--borda:#E3CDB5;--marrom:#765039;--cafe:#4B3621}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--cafe);font:17px/1.6 Inter,system-ui,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,56px);font-weight:700}
+h2{font-size:clamp(27px,3.4vw,38px);font-weight:700}
+h3{font-size:18px;font-weight:700}
+p{margin:0}
+a{color:var(--marrom)}
+a:focus-visible{outline:3px solid var(--marrom);outline-offset:3px;border-radius:6px}
+img{display:block;max-width:100%;height:auto}
+.faixa{padding-inline:max(5vw,20px)}
+.meio{max-width:1120px;margin:auto}
+.topo{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding-block:14px}
+.topo img{width:172px}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+nav a{padding:10px 0;text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+.creme{background:var(--creme)}
+.abre{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,72px);align-items:center}
+.abre>div{padding-block:clamp(36px,6vw,80px)}
+.abre .marca{display:flex;align-items:center;gap:14px;font:700 21px Montserrat,sans-serif;color:var(--marrom);margin-bottom:22px}
+.marca img{width:56px;border-radius:14px}
+.abre p{font-size:19px;margin-top:18px;max-width:34em}
+.aviso{display:inline-block;margin-top:28px;background:#fff;border:1px solid var(--borda);font-weight:600;padding:9px 18px;border-radius:999px}
+.abre .nota{font-size:15px;margin-top:12px;color:var(--marrom)}
+.tela{align-self:end;height:clamp(430px,50vw,600px);overflow:hidden;padding-top:36px}
+.tela img{width:min(100%,400px);margin:auto}
+.bloco{padding-block:clamp(44px,6vw,84px)}
+.bloco>.meio>p{margin-top:14px;max-width:42em}
+.funcoes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:36px}
+.funcoes p{margin-top:6px}
+.telas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin-top:36px}
+figure{margin:0}
+figcaption{margin-top:12px;text-align:center;font-weight:600}
+.privado{background:var(--cafe);color:#fff}
+.privado ul{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px}
+.privado strong{display:block;font:700 20px/1.3 Montserrat,sans-serif;margin-bottom:4px}
+.privado a{color:#fff}
+.guard{display:flex;gap:24px;align-items:flex-start}
+.guard>img{width:88px;border-radius:20px;flex:none}
+.guard p{margin-top:10px;max-width:40em}
+.contato a{font-weight:600;overflow-wrap:anywhere}
+footer{padding-block:26px;font-size:15px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:760px){.abre{grid-template-columns:minmax(0,1fr);gap:0}.abre>div{padding-bottom:8px}.abre>.tela{height:440px;padding-top:28px}.tela img{width:min(84%,330px)}.funcoes,.privado ul{grid-template-columns:minmax(0,1fr);gap:22px}
+.telas{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding-inline:20px}.telas figure{flex:0 0 250px;scroll-snap-align:center}}
+@media(max-width:480px){.guard{flex-direction:column;gap:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header><div><h1>Cerne Software</h1><p>Apps simples, que funcionam no seu aparelho.</p></div></header>
+<header class="faixa"><div class="meio topo">
+<a href="/"><img src="imagens/cerne-logo.svg" width="172" height="68" alt="Cerne Software"></a>
+<nav aria-label="Principal"><a href="#cerne-pdf">Cerne PDF</a><a href="#cerne-guard">Cerne Guard</a><a href="#contato">Contato</a></nav>
+</div></header>
 <main>
-<section class="app">
-<h2>Cerne Guard</h2>
+<section class="faixa creme" id="cerne-pdf"><div class="meio abre">
+<div>
+<div class="marca"><img src="imagens/cerne-pdf.png" width="56" height="56" alt="">Cerne PDF</div>
+<h1>Leia, edite e assine PDFs no celular</h1>
+<p>Um app para Android que reúne leitura, organização, edição, digitalização e assinatura. Os documentos são processados no próprio aparelho.</p>
+<span class="aviso">Em breve na Google Play</span>
+<p class="nota">App em fase de testes.</p>
+</div>
+<div class="tela"><img src="imagens/inicio.webp" width="680" height="1245" alt="Tela inicial do Cerne PDF, com o botão Abrir arquivo e as ferramentas para juntar, extrair, organizar e dividir PDFs"></div>
+</div></section>
+
+<section class="faixa bloco"><div class="meio">
+<h2>O que o Cerne PDF faz</h2>
+<p>A leitura e as ferramentas essenciais são gratuitas. Os itens marcados com Pro fazem parte da versão paga, com pagamento único.</p>
+<div class="funcoes">
+<div><h3>Ler e anotar</h3><p>Pesquisa no texto, leitura em voz alta, impressão, destaques e desenho à mão livre.</p></div>
+<div><h3>Organizar</h3><p>Juntar, dividir, extrair, girar e reordenar páginas, comprimir e proteger com senha.</p></div>
+<div><h3>Assinar e rubricar</h3><p>Assinatura desenhada uma vez, posicionada onde for preciso, com rubrica em todas as páginas.</p></div>
+<div><h3>Editar e tarjar (Pro)</h3><p>Correção de textos, valores e datas na página. O conteúdo sob a tarja é removido do arquivo.</p></div>
+<div><h3>Digitalizar e converter</h3><p>Documentos pela câmera, com correção de perspectiva. Reconhecimento de texto e conversão para Word e Excel no Pro.</p></div>
+<div><h3>Assinatura digital ICP-Brasil</h3><p>Para quem já tem certificado A1 (e-CPF ou e-CNPJ). Oferecida em compra própria; o certificado não está incluído.</p></div>
+</div>
+</div></section>
+
+<section class="faixa creme bloco"><div class="meio">
+<h2>Cada tarefa em poucos passos</h2>
+<div class="telas">
+<figure><img src="imagens/assinar.webp" width="680" height="1252" loading="lazy" alt="Tela de assinatura, com a assinatura e a rubrica posicionadas em um contrato"><figcaption>Assinatura e rubrica</figcaption></figure>
+<figure><img src="imagens/tarjar.webp" width="680" height="1241" loading="lazy" alt="Tela de tarja, com dados pessoais cobertos em um contrato"><figcaption>Tarja de dados pessoais</figcaption></figure>
+<figure><img src="imagens/converter.webp" width="680" height="1245" loading="lazy" alt="Tela de conversão de PDF para Word ou Excel"><figcaption>PDF para Word ou Excel</figcaption></figure>
+</div>
+</div></section>
+
+<section class="faixa privado bloco"><div class="meio">
+<h2>Seus documentos ficam no seu aparelho</h2>
+<ul>
+<li><strong>Sem envio de documentos</strong>O processamento é feito no próprio celular.</li>
+<li><strong>Sem cadastro</strong>O app funciona sem criar conta.</li>
+<li><strong>Sem anúncios</strong>Nenhuma propaganda dentro do app.</li>
+</ul>
+<p><a href="cerne-pdf-privacidade.html">Política de privacidade do Cerne PDF</a></p>
+</div></section>
+
+<section class="faixa bloco" id="cerne-guard"><div class="meio guard">
+<img src="imagens/cerne-guard.png" width="88" height="88" alt="">
+<div><h2>Cerne Guard</h2>
 <p>Pede seu PIN ou sua digital para abrir os apps que você escolher.</p>
-<p><a href="cerne-guard-privacidade.html">Política de privacidade</a></p>
-</section>
-<p>Contato: <a href="mailto:contato.cernesoftware@gmail.com">contato.cernesoftware@gmail.com</a></p>
+<p><a href="cerne-guard-privacidade.html">Política de privacidade do Cerne Guard</a></p></div>
+</div></section>
+
+<section class="faixa creme bloco contato" id="contato"><div class="meio">
+<h2>Contato</h2>
+<p>Dúvidas, sugestões ou suporte: <a href="mailto:contato@cernesoftware.com.br">contato@cernesoftware.com.br</a></p>
+</div></section>
 </main>
-<footer>© Cerne Software</footer>
+<div class="faixa"><footer class="meio"><span>© 2026 Cerne Software</span><span><a href="cerne-pdf-privacidade.html">Privacidade: Cerne PDF</a> · <a href="cerne-guard-privacidade.html">Privacidade: Cerne Guard</a></span></footer></div>
 </body>
 </html>
